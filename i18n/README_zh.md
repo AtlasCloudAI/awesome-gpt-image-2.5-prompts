@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-gpt-image-2.5-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-418%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-436%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 
 | [浏览提示词](https://www.atlascloud.ai/prompts-hub/gpt-image-2-5-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts&locale=zh-CN) | [提交提示词](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) | [获取 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) |
 |---|---|---|---|
@@ -102,9 +102,9 @@ GPT Image 2.5(官方名 ChatGPT Images 2.5,2026-09-08 发布)是 OpenAI 的图�
 
 | 指标 | 数量 |
 |--------|-------|
-| 提示词总数 | **418** |
+| 提示词总数 | **436** |
 | 分类数 | **4** |
-| 预览图数 | **418** |
+| 预览图数 | **436** |
 | 最后更新 | **2026-12-09** |
 
 <a id="browse-by-category"></a>
@@ -114,7 +114,7 @@ GPT Image 2.5(官方名 ChatGPT Images 2.5,2026-09-08 发布)是 OpenAI 的图�
 
 - [`参考图保真`](#category-1): **78**
 - [`精准编辑`](#category-2): **17**
-- [`风格与理解力`](#category-3): **255**
+- [`风格与理解力`](#category-3): **273**
 - [`复杂版式与文字`](#category-4): **68**
 
 <a id="all-prompts"></a>
@@ -2363,7 +2363,7 @@ Photorealistic contact shadows and fabric texture.
 
 <a id="category-3"></a>
 
-### 风格与理解力 (255)
+### 风格与理解力 (273)
 
 ### No. 1: 赛博朋克夜都市
 
@@ -8431,6 +8431,461 @@ A hyper-realistic cinematic portrait of a stylish young bearded man wearing dark
 
 ```text
 Create a high-fashion black and white editorial portrait of a young man with thick naturally curly dark hair, wearing an oversized black T-shirt with a small minimalist “NOCTIS” logo centered on the chest, layered over a white long-sleeve shirt.
+```
+
+### No. 256: 月下女巫肖像
+
+- **分类:** `风格与理解力`
+- **来源:** `x`
+- **作者:** Yeti Images
+- **语言:** `zh`
+- **成品图:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1189_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1189_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+🧠模型：gpt-image-2.5-flare
+📷提示词：一幅发光的月下肖像，描绘一位空灵的银发女巫，她拥有虹彩龙鳞般的肌肤和锐利的紫罗兰色眼睛，身披一件由……编织而成的飘逸斗篷
+
+#### 提示词
+
+```text
+A luminous moonlit portrait of an ethereal silver-haired sorceress with iridescent dragon-scale skin and piercing violet eyes, draped in a flowing cloak woven from living st... See alt text for more
+```
+
+### No. 257: 1970年代科幻平装书封面
+
+- **分类:** `风格与理解力`
+- **来源:** `x`
+- **作者:** Super Prompts
+- **语言:** `zh`
+- **成品图:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1190_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1190_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+偷师这个GPT Image 2.5提示词：
+
+"虚构小说《玻璃轨道》（作者：玛拉·文恩）的1970年代科幻平装书封面：一幅喷绘画作，描绘一个巨大的半透明球体悬浮在……之上"
+
+#### 提示词
+
+```text
+"1970s science-fiction paperback book cover for a fictional novel 'THE GLASS ORBIT' by 'Mara Venn': airbrushed painting of a giant translucent sphere hovering over a…"
+
+1970s Sci-Fi Paperback Cover. Full card in the library (link in bio).
+```
+
+### No. 258: 饰有蜻蜓纹身的精灵女巫
+
+- **分类:** `风格与理解力`
+- **来源:** `x`
+- **作者:** Yeti Images
+- **语言:** `zh`
+- **成品图:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1195_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1195_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+🧠模型：gpt-image-2.5-flare
+📷提示词：创作一幅引人注目的肖像，描绘一位银发精灵女巫，其颧骨上螺旋状地纹有虹彩的蜻蜓翅膀纹身，身着由……编织的飘逸长袍
+
+#### 提示词
+
+```text
+Create a striking portrait of a silver-haired elven sorceress with iridescent, dragonfly-wing tattoos spiraling across her cheekbones, clad in flowing robes woven from midni... See alt text for more
+```
+
+### No. 259: 卡通渲染英雄对战石巨人
+
+- **分类:** `风格与理解力`
+- **来源:** `x`
+- **作者:** Super Prompts
+- **语言:** `zh`
+- **成品图:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1197_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1197_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+一个提示词，一个模型，成就此画面。
+
+#### 提示词
+
+```text
+One prompt, one model, this shot.
+
+GPT Image 2.5:
+"Cel-shaded action game key moment: a small hero with a glowing sword faces a colossal stone golem boss rising from a ruined circular arena, cracks of molten light running through its body. Anime cel shading with bold black…"
+```
+
+### No. 260: 采用雕塑感镜头的奢华科技时尚广告
+
+- **分类:** `风格与理解力`
+- **来源:** `x`
+- **作者:** Ottermind
+- **语言:** `zh`
+- **成品图:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1200_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1200_0.jpg" width="480" referrerpolicy="no-referrer">
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1200_1.jpg" width="480" referrerpolicy="no-referrer">
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1200_2.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+格调非凡，绝不流俗。
+
+#### 提示词
+
+```text
+A Luxury tech fashion campaign, oversized professional telephoto camera lens placed horizontally like a sculptural object, female model
+```
+
+### No. 261: 紫金星云中的探索飞船
+
+- **分类:** `风格与理解力`
+- **来源:** `x`
+- **作者:** Yeti Images
+- **语言:** `zh`
+- **成品图:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1202_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1202_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+🧠模型：gpt-image-2.5-flare
+📷提示词：一艘巨大的探索飞船滑行在由旋涡状紫金色气体组成的空灵星云中，在一颗在……光芒下闪烁的巨型环状行星映衬下显得十分渺小
+
+#### 提示词
+
+```text
+A colossal exploration vessel glides through an ethereal nebula of swirling violet and gold gases, dwarfed by a colossal ringed planet that glows under the light of a binary... See alt text for more
+```
+
+### No. 262: 温馨蕾丝与羔羊皮插画美学
+
+- **分类:** `风格与理解力`
+- **来源:** `x`
+- **作者:** Viki
+- **语言:** `zh`
+- **成品图:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1204_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1204_0.jpg" width="480" referrerpolicy="no-referrer">
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1204_1.jpg" width="480" referrerpolicy="no-referrer">
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1204_2.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+蕾丝、旧木料与羔羊皮，系上一个蝴蝶结——一种时光缓慢而温暖流淌的美学。
+
+#### 提示词
+
+```text
+Lace, worn wood and lambskin with a bow - an aesthetic in which time flows slowly and warmly.
+your illustration/card
+
+Created in @dreamina_ai
+🏞 Model: GPT Image 2.5 Sunburst
+#DreaminaCPP #DreaminaAI 
+
+🏞 Prompt 1:
+A cute, fluffy lamb with big blue eyes and rosy cheeks sits on a
+```
+
+### No. 263: 极简黑白电影海报
+
+- **分类:** `风格与理解力`
+- **来源:** `x`
+- **作者:** Soul | AI
+- **语言:** `zh`
+- **成品图:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1206_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1206_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+黑白配色、戏剧性打光、深邃阴影、强烈表情，以及极简的电影海报构图。
+
+#### 提示词
+
+```text
+Black-and-white, dramatic lighting, deep shadows, powerful expression, and minimalist movie-poster composition.
+GPT image 2.5 @ChatGPT 
+Prompt 👇
+```
+
+### No. 264: 混乱早餐晨间卡通故事书插画
+
+- **分类:** `风格与理解力`
+- **来源:** `x`
+- **作者:** Cherry
+- **语言:** `zh`
+- **成品图:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1210_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1210_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+狗狗的计划 👀
+
+GPT Image 2.5
+
+提示词：
+
+{
+  "prompt": "一幅搞笑又温馨的手绘卡通故事书插画，描绘一对年轻夫妇在他们舒适的厨房里经历一个混乱的早餐早晨……"
+
+#### 提示词
+
+```text
+{
+  "prompt": "A hilarious, heartwarming hand-drawn cartoon storybook illustration of a young couple having a chaotic breakfast morning in their cozy kitchen. A cute blonde woman with messy hair and oversized round glasses is happily
+```
+
+### No. 265: 炭黑与朱红城市旅行海报
+
+- **分类:** `风格与理解力`
+- **来源:** `x`
+- **作者:** Duet | AI
+- **语言:** `zh`
+- **成品图:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1211_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1211_0.jpg" width="480" referrerpolicy="no-referrer">
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1211_1.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+用GPT Image 2.5将日常城市街道变成可收藏的旅行海报。
+
+#### 提示词
+
+```text
+Collectible charcoal-and-vermilion travel poster of [City].
+Vertical 4:5, pure-white paper.
+
+SUBJECT
+An authentic everyday street, with [Landmark] as a quiet discovery in the distance (if
+```
+
+### No. 266: 太阳辅助军冲锋场景
+
+- **分类:** `风格与理解力`
+- **来源:** `x`
+- **作者:** Mainstream Madness
+- **语言:** `zh`
+- **成品图:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1226_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1226_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+太阳辅助军的冲锋
+他们也不过是凡人。
+
+#### 提示词
+
+```text
+The Solar Auxilia Charge
+They were only men. No gene-seed, no second heart, no Primarch's blood in their veins. Just void armour, a Kalibrav lasrifle and the discipline of the Saturnyne Rams drilled into them from the first day. When the Sons of Horus turned on the Emperor, the
+```
+
+### No. 267: 卡塔昌士兵丛林场景
+
+- **分类:** `风格与理解力`
+- **来源:** `x`
+- **作者:** Mainstream Madness
+- **语言:** `zh`
+- **成品图:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1227_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1227_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+莫要回头
+卡塔昌人成长在一个万物皆欲取你性命的死亡世界，因此这位士兵比大多数人更了解丛林。
+
+#### 提示词
+
+```text
+Don't Look Back
+Catachans are raised on a death world where everything wants to kill you, so this one knows the jungle better than most. He heard the rustle in the brush. He saw the eyes. He has his lasgun up and his finger on the trigger, waiting for it to move. What he doesn't
+```
+
+### No. 268: 埃弗索刺客突袭地堡
+
+- **分类:** `风格与理解力`
+- **来源:** `x`
+- **作者:** Mainstream Madness
+- **语言:** `zh`
+- **成品图:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1228_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1228_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+埃弗索刺客 unleashed
+将军曾以为他的地堡是这颗星球上最安全的地方。
+
+#### 提示词
+
+```text
+The Eversor Unleashed
+The general thought his bunker was the safest place on the planet. Ferrocrete walls ten feet thick, a hand-picked guard and a war map showing a rebellion he was winning. Then the doors blew in, and something came through them faster than anyone could aim.
+```
+
+### No. 269: 黑色主教与原体场景
+
+- **分类:** `风格与理解力`
+- **来源:** `x`
+- **作者:** Mainstream Madness
+- **语言:** `zh`
+- **成品图:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1229_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1229_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+黑色主教之心
+考斯在燃烧，而在‘不忠帝王号’的舰桥上，科尔·法伦以为他已胜券在握。
+
+#### 提示词
+
+```text
+The Heart of the Black Cardinal
+Calth burns, and on the bridge of the Infidus Imperator, Kor Phaeron thinks he has won. His cursed blade has opened the Primarch's throat, and the Black Cardinal is sure the Lord of Ultramar will fall to his knees like Horus did. But Roboute
+```
+
+### No. 270: 审判官对战嗜血狂魔场景
+
+- **分类:** `风格与理解力`
+- **来源:** `x`
+- **作者:** Mainstream Madness
+- **语言:** `zh`
+- **成品图:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1230_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1230_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+猎魔人的布道
+邪教徒曾以为他们那鲜血浸染的祈祷已打开了一扇门。
+
+#### 提示词
+
+```text
+The Daemonhunter's Sermon
+The cult thought their blood-soaked prayers had opened a door. They were right. The Bloodthirster tears up through the cathedral floor in fire and ruin, but the Ordo Malleus was already waiting. Inquisitor Lord Torquemada Coteaz, High Protector of the
+```
+
+### No. 271: 冰川冰壁自然摄影
+
+- **分类:** `风格与理解力`
+- **来源:** `x`
+- **作者:** Andy
+- **语言:** `zh`
+- **成品图:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1231_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1231_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+使用 Token360 · GPT Image 2.5 Flare
+
+提示词 👇
+
+一张十六比九横版自然摄影静帧，画面主体是格陵兰冰川断裂的冰壁，低垂的云层压在冰壁上方。一只白色北极燕鸥掠过画面中段一道浅色冰带，用鸟的体型为整座冰壁提供真实的尺度参照。
+
+#### 提示词
+
+```text
+用 Token360 · GPT Image 2.5 Flare
+
+提示词 👇
+
+一张十六比九横版自然摄影静帧，画面主体是格陵兰冰川断裂的冰壁，低垂的云层压在冰壁上方。一只白色北极燕鸥掠过画面中段一道浅色冰带，用鸟的体型为整座冰壁提供真实的尺度参照。
+```
+
+### No. 272: 红色恐怖矿场袭击
+
+- **分类:** `风格与理解力`
+- **来源:** `x`
+- **作者:** Mainstream Madness
+- **语言:** `zh`
+- **成品图:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1232_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1232_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+红色恐怖（德夫兰的恐怖）
+它在一艘废弃货船的残骸中来到了德夫兰。
+
+#### 提示词
+
+```text
+The Red Terror (Terror on Devlan)
+It came to Devlan in the wreckage of a dead freighter. Then it went into the mines. Night after night it burst from the dark, dragged men screaming into the tunnels and vanished before anyone could fire a shot. So the Cadian 82nd sent in their
+```
+
+### No. 273: 男子身后火焰与灰烬的轨迹
+
+- **分类:** `风格与理解力`
+- **来源:** `x`
+- **作者:** Mainstream Madness
+- **语言:** `zh`
+- **成品图:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1234_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1234_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+在他经过之后
+他从未低头看。
+
+#### 提示词
+
+```text
+After He Passed
+He never looked down. He didn't stop, didn't notice, didn't care. He just walked through the block the way a man walks through tall grass, and when he was gone the street was left with nothing but fire, ash and the sound of a burst water main. A man crawls out of
 ```
 
 <a id="category-4"></a>

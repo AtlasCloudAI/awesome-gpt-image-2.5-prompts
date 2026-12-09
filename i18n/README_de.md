@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-gpt-image-2.5-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-418%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-436%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 
 | [Browse prompts](https://www.atlascloud.ai/prompts-hub/gpt-image-2-5-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) |
 |---|---|---|---|
@@ -102,9 +102,9 @@ Every record keeps its category, source, author, source link, input references a
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **418** |
+| Total Prompts | **436** |
 | Categories | **4** |
-| Preview Images | **418** |
+| Preview Images | **436** |
 | Last Updated | **2026-12-09** |
 
 <a id="browse-by-category"></a>
@@ -114,7 +114,7 @@ Every record keeps its category, source, author, source link, input references a
 
 - [`Reference Fidelity`](#category-1): **78**
 - [`Precision Editing`](#category-2): **17**
-- [`Style & Intelligence`](#category-3): **255**
+- [`Style & Intelligence`](#category-3): **273**
 - [`Layout & Typography`](#category-4): **68**
 
 <a id="all-prompts"></a>
@@ -2363,7 +2363,7 @@ Photorealistic contact shadows and fabric texture.
 
 <a id="category-3"></a>
 
-### Style & Intelligence (255)
+### Style & Intelligence (273)
 
 ### No. 1: Cyberpunk Metropolis At Night
 
@@ -8431,6 +8431,461 @@ Ein Prompt zur Erstellung eines Schwarz-Weiß High-Fashion-Porträts eines junge
 
 ```text
 Create a high-fashion black and white editorial portrait of a young man with thick naturally curly dark hair, wearing an oversized black T-shirt with a small minimalist “NOCTIS” logo centered on the chest, layered over a white long-sleeve shirt.
+```
+
+### No. 256: Porträt einer mondbeschienenen Zauberin
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Yeti Images
+- **Language:** `de`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1189_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1189_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+🧠Modell: gpt-image-2.5-flare
+📷Prompt: Ein leuchtendes, mondbeschienenes Porträt einer ätherischen, silberhaarigen Zauberin mit schillernder Drachenschuppenhaut und durchdringenden violetten Augen, gehüllt in einen fließenden Umhang, gewoben aus
+
+#### Prompt
+
+```text
+A luminous moonlit portrait of an ethereal silver-haired sorceress with iridescent dragon-scale skin and piercing violet eyes, draped in a flowing cloak woven from living st... See alt text for more
+```
+
+### No. 257: Taschenbuch-Cover im Sci-Fi-Stil der 1970er
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Super Prompts
+- **Language:** `de`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1190_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1190_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+Klau dir diesen GPT Image 2.5-Prompt:
+
+"Taschenbuch-Cover im Science-Fiction-Stil der 1970er für einen fiktionalen Roman 'THE GLASS ORBIT' von 'Mara Venn': Airbrush-Gemälde einer riesigen durchscheinenden Kugel, die über einem… schwebt"
+
+#### Prompt
+
+```text
+"1970s science-fiction paperback book cover for a fictional novel 'THE GLASS ORBIT' by 'Mara Venn': airbrushed painting of a giant translucent sphere hovering over a…"
+
+1970s Sci-Fi Paperback Cover. Full card in the library (link in bio).
+```
+
+### No. 258: Elbische Zauberin mit Libellen-Tattoos
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Yeti Images
+- **Language:** `de`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1195_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1195_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+🧠Modell: gpt-image-2.5-flare
+📷Prompt: Erstelle ein eindrucksvolles Porträt einer silberhaarigen elbischen Zauberin mit schillernden Libellenflügel-Tattoos, die sich über ihre Wangenknochen winden, gekleidet in fließende Gewänder, gewoben aus
+
+#### Prompt
+
+```text
+Create a striking portrait of a silver-haired elven sorceress with iridescent, dragonfly-wing tattoos spiraling across her cheekbones, clad in flowing robes woven from midni... See alt text for more
+```
+
+### No. 259: Cel-Shaded-Held gegen Stein-Golem
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Super Prompts
+- **Language:** `de`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1197_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1197_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+Ein Prompt, ein Modell, diese Aufnahme.
+
+#### Prompt
+
+```text
+One prompt, one model, this shot.
+
+GPT Image 2.5:
+"Cel-shaded action game key moment: a small hero with a glowing sword faces a colossal stone golem boss rising from a ruined circular arena, cracks of molten light running through its body. Anime cel shading with bold black…"
+```
+
+### No. 260: Luxus-Tech-Modekampagne mit skulpturaler Linse
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Ottermind
+- **Language:** `de`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1200_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1200_0.jpg" width="480" referrerpolicy="no-referrer">
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1200_1.jpg" width="480" referrerpolicy="no-referrer">
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1200_2.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+Zu klasse, um gewöhnlich zu sein.
+
+#### Prompt
+
+```text
+A Luxury tech fashion campaign, oversized professional telephoto camera lens placed horizontally like a sculptural object, female model
+```
+
+### No. 261: Forschungsschiff in violett-goldener Nebel
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Yeti Images
+- **Language:** `de`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1202_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1202_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+🧠Modell: gpt-image-2.5-flare
+📷Prompt: Ein kolossales Forschungsschiff gleitet durch einen ätherischen Nebel aus wirbelnden violetten und goldenen Gasen, winzig erscheinend neben einem riesigen Ringplaneten, der im Licht o
+
+#### Prompt
+
+```text
+A colossal exploration vessel glides through an ethereal nebula of swirling violet and gold gases, dwarfed by a colossal ringed planet that glows under the light of a binary... See alt text for more
+```
+
+### No. 262: Gemütliche Spitze-und-Lammfell-Illustrationsästhetik
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Viki
+- **Language:** `de`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1204_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1204_0.jpg" width="480" referrerpolicy="no-referrer">
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1204_1.jpg" width="480" referrerpolicy="no-referrer">
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1204_2.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+Spitze, abgenutztes Holz und Lammfell mit einer Schleife - eine Ästhetik, in der die Zeit langsam und warm fließt.
+
+#### Prompt
+
+```text
+Lace, worn wood and lambskin with a bow - an aesthetic in which time flows slowly and warmly.
+your illustration/card
+
+Created in @dreamina_ai
+🏞 Model: GPT Image 2.5 Sunburst
+#DreaminaCPP #DreaminaAI 
+
+🏞 Prompt 1:
+A cute, fluffy lamb with big blue eyes and rosy cheeks sits on a
+```
+
+### No. 263: Minimalistisches Schwarz-Weiß-Filmplakat
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Soul | AI
+- **Language:** `de`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1206_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1206_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+Schwarz-weiß, dramatische Beleuchtung, tiefe Schatten, ausdrucksstarke Darstellung und minimalistische Filmplakat-Komposition.
+
+#### Prompt
+
+```text
+Black-and-white, dramatic lighting, deep shadows, powerful expression, and minimalist movie-poster composition.
+GPT image 2.5 @ChatGPT 
+Prompt 👇
+```
+
+### No. 264: Chaotische Frühstücksmorgen-Cartoon-Geschichtenbuch-Illustration
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Cherry
+- **Language:** `de`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1210_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1210_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+DER PLAN DES HUNDES 👀
+
+GPT Image 2.5 
+
+Prompt : 
+
+{
+  "prompt": "Eine urkomische, herzerwärmende handgezeichnete Cartoon-Geschichtenbuch-Illustration eines jungen Paares, das einen chaotischen Frühstücksmorgen in seiner gemütlich
+
+#### Prompt
+
+```text
+{
+  "prompt": "A hilarious, heartwarming hand-drawn cartoon storybook illustration of a young couple having a chaotic breakfast morning in their cozy kitchen. A cute blonde woman with messy hair and oversized round glasses is happily
+```
+
+### No. 265: Reiseplakat einer Stadt in Kohle und Zinnoberrot
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Duet | AI
+- **Language:** `de`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1211_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1211_0.jpg" width="480" referrerpolicy="no-referrer">
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1211_1.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+Alltägliche Stadtstraßen in sammelwürdige Reiseplakate mit GPT Image 2.5 verwandeln.
+
+#### Prompt
+
+```text
+Collectible charcoal-and-vermilion travel poster of [City].
+Vertical 4:5, pure-white paper.
+
+SUBJECT
+An authentic everyday street, with [Landmark] as a quiet discovery in the distance (if
+```
+
+### No. 266: Sturmszene der Solar Auxilia
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Mainstream Madness
+- **Language:** `de`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1226_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1226_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+Der Sturmangriff der Solar Auxilia
+Sie waren nur Männer.
+
+#### Prompt
+
+```text
+The Solar Auxilia Charge
+They were only men. No gene-seed, no second heart, no Primarch's blood in their veins. Just void armour, a Kalibrav lasrifle and the discipline of the Saturnyne Rams drilled into them from the first day. When the Sons of Horus turned on the Emperor, the
+```
+
+### No. 267: Dschungelszene mit Catachan-Soldat
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Mainstream Madness
+- **Language:** `de`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1227_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1227_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+Schau nicht zurück
+Catachaner werden auf einer Todeswelt aufgezogen, auf der alles dich töten will, daher kennt dieser den Dschungel besser als die meisten.
+
+#### Prompt
+
+```text
+Don't Look Back
+Catachans are raised on a death world where everything wants to kill you, so this one knows the jungle better than most. He heard the rustle in the brush. He saw the eyes. He has his lasgun up and his finger on the trigger, waiting for it to move. What he doesn't
+```
+
+### No. 268: Bunkerangriff eines Eversor-Attentäters
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Mainstream Madness
+- **Language:** `de`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1228_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1228_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+Der entfesselte Eversor
+Der General dachte, sein Bunker sei der sicherste Ort auf dem Planeten.
+
+#### Prompt
+
+```text
+The Eversor Unleashed
+The general thought his bunker was the safest place on the planet. Ferrocrete walls ten feet thick, a hand-picked guard and a war map showing a rebellion he was winning. Then the doors blew in, and something came through them faster than anyone could aim.
+```
+
+### No. 269: Szene mit schwarzem Kardinal und Primarch
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Mainstream Madness
+- **Language:** `de`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1229_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1229_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+Das Herz des schwarzen Kardinals
+Calth brennt, und auf der Brücke der Infidus Imperator glaubt Kor Phaeron, gewonnen zu haben.
+
+#### Prompt
+
+```text
+The Heart of the Black Cardinal
+Calth burns, and on the bridge of the Infidus Imperator, Kor Phaeron thinks he has won. His cursed blade has opened the Primarch's throat, and the Black Cardinal is sure the Lord of Ultramar will fall to his knees like Horus did. But Roboute
+```
+
+### No. 270: Szene: Inquisitor gegen Blutdürster
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Mainstream Madness
+- **Language:** `de`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1230_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1230_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+Die Predigt des Dämonenjägers
+Der Kult glaubte, ihre blutgetränkten Gebete hätten eine Tür geöffnet.
+
+#### Prompt
+
+```text
+The Daemonhunter's Sermon
+The cult thought their blood-soaked prayers had opened a door. They were right. The Bloodthirster tears up through the cathedral floor in fire and ruin, but the Ordo Malleus was already waiting. Inquisitor Lord Torquemada Coteaz, High Protector of the
+```
+
+### No. 271: Naturfotografie einer Gletschereiswand
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Andy
+- **Language:** `de`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1231_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1231_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+Mit Token360 · GPT Image 2.5 Flare
+
+Prompt 👇
+
+Ein Standbild im Querformat 16:9 für Naturfotografie, dessen Hauptmotiv eine gebrochene Eiswand eines grönländischen Gletschers ist. Tief hängende Wolken lasten über der Eiswand. Ein weißer Küstenseeschwalbe fliegt über einen hellen Eisstreifen in der Bildmitte, wobei die Größe des Vogels als realistischer Maßstab für die gesamte Eiswand dient.
+
+#### Prompt
+
+```text
+用 Token360 · GPT Image 2.5 Flare
+
+提示词 👇
+
+一张十六比九横版自然摄影静帧，画面主体是格陵兰冰川断裂的冰壁，低垂的云层压在冰壁上方。一只白色北极燕鸥掠过画面中段一道浅色冰带，用鸟的体型为整座冰壁提供真实的尺度参照。
+```
+
+### No. 272: Angriff des Roten Terrors in Minen
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Mainstream Madness
+- **Language:** `de`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1232_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1232_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+Der Rote Terror (Terror auf Devlan)
+Er kam nach Devlan im Wrack eines toten Frachters.
+
+#### Prompt
+
+```text
+The Red Terror (Terror on Devlan)
+It came to Devlan in the wreckage of a dead freighter. Then it went into the mines. Night after night it burst from the dark, dragged men screaming into the tunnels and vanished before anyone could fire a shot. So the Cadian 82nd sent in their
+```
+
+### No. 273: Mann, der eine Spur aus Feuer und Asche hinterlässt
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Mainstream Madness
+- **Language:** `de`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1234_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1234_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+Nachdem er vorbeiging
+Er schaute nie nach unten.
+
+#### Prompt
+
+```text
+After He Passed
+He never looked down. He didn't stop, didn't notice, didn't care. He just walked through the block the way a man walks through tall grass, and when he was gone the street was left with nothing but fire, ash and the sound of a burst water main. A man crawls out of
 ```
 
 <a id="category-4"></a>

@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-gpt-image-2.5-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-418%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-436%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 
 | [Browse prompts](https://www.atlascloud.ai/prompts-hub/gpt-image-2-5-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) |
 |---|---|---|---|
@@ -102,9 +102,9 @@ Every record keeps its category, source, author, source link, input references a
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **418** |
+| Total Prompts | **436** |
 | Categories | **4** |
-| Preview Images | **418** |
+| Preview Images | **436** |
 | Last Updated | **2026-12-09** |
 
 <a id="browse-by-category"></a>
@@ -114,7 +114,7 @@ Every record keeps its category, source, author, source link, input references a
 
 - [`Reference Fidelity`](#category-1): **78**
 - [`Precision Editing`](#category-2): **17**
-- [`Style & Intelligence`](#category-3): **255**
+- [`Style & Intelligence`](#category-3): **273**
 - [`Layout & Typography`](#category-4): **68**
 
 <a id="all-prompts"></a>
@@ -2363,7 +2363,7 @@ Photorealistic contact shadows and fabric texture.
 
 <a id="category-3"></a>
 
-### Style & Intelligence (255)
+### Style & Intelligence (273)
 
 ### No. 1: Cyberpunk Metropolis At Night
 
@@ -8431,6 +8431,461 @@ A hyper-realistic cinematic portrait of a stylish young bearded man wearing dark
 
 ```text
 Create a high-fashion black and white editorial portrait of a young man with thick naturally curly dark hair, wearing an oversized black T-shirt with a small minimalist “NOCTIS” logo centered on the chest, layered over a white long-sleeve shirt.
+```
+
+### No. 256: 달빛 마녀 초상화
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Yeti Images
+- **Language:** `ko`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1189_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1189_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+🧠모델: gpt-image-2.5-flare
+📷프롬프트: 무지갯빛 용 비늘 피부와 날카로운 보라색 눈을 가진, 은빛 머리의 신비로운 마녀가 달빛 아래 빛나는 초상화. 그녀는 흐르는 듯한 망토를 두르고 있는데, 그 망토는...
+
+#### Prompt
+
+```text
+A luminous moonlit portrait of an ethereal silver-haired sorceress with iridescent dragon-scale skin and piercing violet eyes, draped in a flowing cloak woven from living st... See alt text for more
+```
+
+### No. 257: 1970년대 공상과학 문고판 표지
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Super Prompts
+- **Language:** `ko`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1190_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1190_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+이 GPT 이미지 2.5 프롬프트를 활용하세요:
+
+"가상의 소설 'THE GLASS ORBIT'(글래스 오빗) by 'Mara Venn'(마라 벤)을 위한 1970년대 공상과학 문고판 책 표지: 거대한 반투명 구체가... 위에 떠 있는 에어브러시 그림"
+
+#### Prompt
+
+```text
+"1970s science-fiction paperback book cover for a fictional novel 'THE GLASS ORBIT' by 'Mara Venn': airbrushed painting of a giant translucent sphere hovering over a…"
+
+1970s Sci-Fi Paperback Cover. Full card in the library (link in bio).
+```
+
+### No. 258: 잠자리 문신의 엘프 마녀
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Yeti Images
+- **Language:** `ko`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1195_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1195_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+🧠모델: gpt-image-2.5-flare
+📷프롬프트: 은빛 머리의 엘프 마녀의 인상적인 초상화를 생성하세요. 그녀의 광대뼈를 따라 소용돌이치며 퍼지는 무지갯빛 잠자리 날개 문신이 있고, 흐르는 로브를 입고 있으며, 그 로브는...
+
+#### Prompt
+
+```text
+Create a striking portrait of a silver-haired elven sorceress with iridescent, dragonfly-wing tattoos spiraling across her cheekbones, clad in flowing robes woven from midni... See alt text for more
+```
+
+### No. 259: 셀 셰이딩 히어로 대 스톤 골렘
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Super Prompts
+- **Language:** `ko`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1197_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1197_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+하나의 프롬프트, 하나의 모델, 이 한 장의 샷.
+
+#### Prompt
+
+```text
+One prompt, one model, this shot.
+
+GPT Image 2.5:
+"Cel-shaded action game key moment: a small hero with a glowing sword faces a colossal stone golem boss rising from a ruined circular arena, cracks of molten light running through its body. Anime cel shading with bold black…"
+```
+
+### No. 260: 조형적 렌즈가 돋보이는 럭셔리 테크 패션 캠페인
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Ottermind
+- **Language:** `ko`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1200_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1200_0.jpg" width="480" referrerpolicy="no-referrer">
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1200_1.jpg" width="480" referrerpolicy="no-referrer">
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1200_2.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+평범하기엔 너무 고급스럽다.
+
+#### Prompt
+
+```text
+A Luxury tech fashion campaign, oversized professional telephoto camera lens placed horizontally like a sculptural object, female model
+```
+
+### No. 261: 보라색과 금빛 성운 속 탐사선
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Yeti Images
+- **Language:** `ko`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1202_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1202_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+🧠모델: gpt-image-2.5-flare
+📷프롬프트: 거대한 탐사선이 소용돌이치는 보라색과 금빛 가스의 신비로운 성운 속을 미끄러지듯 항해합니다. 그 옆으로 빛나는 거대한 고리 행성이 빛 아래...
+
+#### Prompt
+
+```text
+A colossal exploration vessel glides through an ethereal nebula of swirling violet and gold gases, dwarfed by a colossal ringed planet that glows under the light of a binary... See alt text for more
+```
+
+### No. 262: 포근한 레이스와 양가죽 일러스트 감성
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Viki
+- **Language:** `ko`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1204_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1204_0.jpg" width="480" referrerpolicy="no-referrer">
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1204_1.jpg" width="480" referrerpolicy="no-referrer">
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1204_2.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+레이스, 낡은 나무, 리본 달린 양가죽 - 시간이 느리고 따뜻하게 흐르는 감성.
+
+#### Prompt
+
+```text
+Lace, worn wood and lambskin with a bow - an aesthetic in which time flows slowly and warmly.
+your illustration/card
+
+Created in @dreamina_ai
+🏞 Model: GPT Image 2.5 Sunburst
+#DreaminaCPP #DreaminaAI 
+
+🏞 Prompt 1:
+A cute, fluffy lamb with big blue eyes and rosy cheeks sits on a
+```
+
+### No. 263: 미니멀리스트 흑백 영화 포스터
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Soul | AI
+- **Language:** `ko`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1206_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1206_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+흑백, 극적인 조명, 깊은 그림자, 강렬한 표정, 미니멀리스트 영화 포스터 구도.
+
+#### Prompt
+
+```text
+Black-and-white, dramatic lighting, deep shadows, powerful expression, and minimalist movie-poster composition.
+GPT image 2.5 @ChatGPT 
+Prompt 👇
+```
+
+### No. 264: 혼란스러운 아침 식사 아침, 만화 스토리북 일러스트
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Cherry
+- **Language:** `ko`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1210_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1210_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+THE DOG'S PLAN 👀
+
+GPT 이미지 2.5
+
+프롬프트:
+
+{
+  "prompt": "젊은 커플이 포근한 주방에서 혼란스러운 아침 식사를 하는, 유쾌하고 마음 따뜻해지는 손으로 그린 만화 스토리북 일러스트"
+
+#### Prompt
+
+```text
+{
+  "prompt": "A hilarious, heartwarming hand-drawn cartoon storybook illustration of a young couple having a chaotic breakfast morning in their cozy kitchen. A cute blonde woman with messy hair and oversized round glasses is happily
+```
+
+### No. 265: 숯과 주홍색 도시 여행 포스터
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Duet | AI
+- **Language:** `ko`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1211_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1211_0.jpg" width="480" referrerpolicy="no-referrer">
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1211_1.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+GPT 이미지 2.5로 일상적인 도시 거리를 수집 가치 있는 여행 포스터로 변환하기.
+
+#### Prompt
+
+```text
+Collectible charcoal-and-vermilion travel poster of [City].
+Vertical 4:5, pure-white paper.
+
+SUBJECT
+An authentic everyday street, with [Landmark] as a quiet discovery in the distance (if
+```
+
+### No. 266: 솔라 옥실리아 돌격 장면
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Mainstream Madness
+- **Language:** `ko`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1226_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1226_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+솔라 옥실리아의 돌격
+그들은 단지 인간이었다.
+
+#### Prompt
+
+```text
+The Solar Auxilia Charge
+They were only men. No gene-seed, no second heart, no Primarch's blood in their veins. Just void armour, a Kalibrav lasrifle and the discipline of the Saturnyne Rams drilled into them from the first day. When the Sons of Horus turned on the Emperor, the
+```
+
+### No. 267: 카타찬 병사 정글 장면
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Mainstream Madness
+- **Language:** `ko`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1227_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1227_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+뒤를 돌아보지 마라
+카타찬 사람들은 모든 것이 당신을 죽이려 하는 죽음의 세계에서 자랐다. 그래서 이 병사는 누구보다 정글을 더 잘 안다.
+
+#### Prompt
+
+```text
+Don't Look Back
+Catachans are raised on a death world where everything wants to kill you, so this one knows the jungle better than most. He heard the rustle in the brush. He saw the eyes. He has his lasgun up and his finger on the trigger, waiting for it to move. What he doesn't
+```
+
+### No. 268: 에버소 어쌔신 벙커 공격
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Mainstream Madness
+- **Language:** `ko`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1228_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1228_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+에버소가 해방되다
+장군은 그의 벙커가 행성에서 가장 안전한 곳이라고 생각했다.
+
+#### Prompt
+
+```text
+The Eversor Unleashed
+The general thought his bunker was the safest place on the planet. Ferrocrete walls ten feet thick, a hand-picked guard and a war map showing a rebellion he was winning. Then the doors blew in, and something came through them faster than anyone could aim.
+```
+
+### No. 269: 흑색 추기경과 프라이마크 장면
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Mainstream Madness
+- **Language:** `ko`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1229_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1229_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+흑색 추기경의 심장
+칼스가 불타고, 인피두스 임페라토르 호의 함교에서, 코르 페론은 자신이 이겼다고 생각한다.
+
+#### Prompt
+
+```text
+The Heart of the Black Cardinal
+Calth burns, and on the bridge of the Infidus Imperator, Kor Phaeron thinks he has won. His cursed blade has opened the Primarch's throat, and the Black Cardinal is sure the Lord of Ultramar will fall to his knees like Horus did. But Roboute
+```
+
+### No. 270: 인퀴지터 대 블러드써스터 장면
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Mainstream Madness
+- **Language:** `ko`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1230_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1230_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+악마 사냥꾼의 설교
+사교도들은 그들의 피로 물든 기도가 문을 열었다고 생각했다.
+
+#### Prompt
+
+```text
+The Daemonhunter's Sermon
+The cult thought their blood-soaked prayers had opened a door. They were right. The Bloodthirster tears up through the cathedral floor in fire and ruin, but the Ordo Malleus was already waiting. Inquisitor Lord Torquemada Coteaz, High Protector of the
+```
+
+### No. 271: 빙하 얼음 벽 자연 사진
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Andy
+- **Language:** `ko`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1231_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1231_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+Token360 · GPT Image 2.5 Flare 사용
+
+프롬프트 👇
+
+16:9 가로 형식의 자연 사진 정지 프레임으로, 주제는 그린란드 빙하 균열의 얼음 벽이며, 낮게 드리운 구름이 얼음 벽 위를 누르고 있습니다. 흰색 북극 제비갈매기가 프레임 중간의 밝은 색 얼음 띠 위를 스치며 날아가고, 새의 크기를 통해 전체 얼음 벽에 대한 실제 규모 참조를 제공합니다.
+
+#### Prompt
+
+```text
+用 Token360 · GPT Image 2.5 Flare
+
+提示词 👇
+
+一张十六比九横版自然摄影静帧，画面主体是格陵兰冰川断裂的冰壁，低垂的云层压在冰壁上方。一只白色北极燕鸥掠过画面中段一道浅色冰带，用鸟的体型为整座冰壁提供真实的尺度参照。
+```
+
+### No. 272: 광산에서의 레드 테러 공격
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Mainstream Madness
+- **Language:** `ko`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1232_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1232_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+레드 테러 (데블란의 공포)
+그것은 죽은 화물선의 잔해 속에서 데블란에 왔다.
+
+#### Prompt
+
+```text
+The Red Terror (Terror on Devlan)
+It came to Devlan in the wreckage of a dead freighter. Then it went into the mines. Night after night it burst from the dark, dragged men screaming into the tunnels and vanished before anyone could fire a shot. So the Cadian 82nd sent in their
+```
+
+### No. 273: 불과 재의 흔적을 남기는 남자
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Mainstream Madness
+- **Language:** `ko`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1234_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1234_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+그가 지나간 후
+그는 결코 아래를 보지 않았다.
+
+#### Prompt
+
+```text
+After He Passed
+He never looked down. He didn't stop, didn't notice, didn't care. He just walked through the block the way a man walks through tall grass, and when he was gone the street was left with nothing but fire, ash and the sound of a burst water main. A man crawls out of
 ```
 
 <a id="category-4"></a>
