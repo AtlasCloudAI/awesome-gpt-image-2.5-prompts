@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-gpt-image-2.5-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-436%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-438%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 
 | [瀏覽提示詞](https://www.atlascloud.ai/prompts-hub/gpt-image-2-5-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts&locale=zh-TW) | [提交提示詞](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) | [取得 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ GPT Image 2.5(官方名 ChatGPT Images 2.5,2026-09-08 發布)是 OpenAI 的圖�
 
 | 指標 | 數量 |
 |--------|-------|
-| 提示詞總數 | **436** |
+| 提示詞總數 | **438** |
 | 分類數 | **4** |
-| 預覽圖數 | **436** |
-| 最後更新 | **2026-12-09** |
+| 預覽圖數 | **438** |
+| 最後更新 | **2026-12-10** |
 
 <a id="browse-by-category"></a>
 
@@ -114,7 +114,7 @@ GPT Image 2.5(官方名 ChatGPT Images 2.5,2026-09-08 發布)是 OpenAI 的圖�
 
 - [`參考圖保真`](#category-1): **78**
 - [`精準編輯`](#category-2): **17**
-- [`風格與理解力`](#category-3): **273**
+- [`風格與理解力`](#category-3): **275**
 - [`複雜版式與文字`](#category-4): **68**
 
 <a id="all-prompts"></a>
@@ -2363,7 +2363,7 @@ Photorealistic contact shadows and fabric texture.
 
 <a id="category-3"></a>
 
-### 風格與理解力 (273)
+### 風格與理解力 (275)
 
 ### No. 1: 夜間賽博龐克大都會
 
@@ -8888,6 +8888,64 @@ After He Passed
 He never looked down. He didn't stop, didn't notice, didn't care. He just walked through the block the way a man walks through tall grass, and when he was gone the street was left with nothing but fire, ash and the sound of a burst water main. A man crawls out of
 ```
 
+### No. 274: 優質寫實飲料廣告海報
+
+- **分類:** `風格與理解力`
+- **來源:** `x`
+- **作者:** @NexoraAI
+- **語言:** `zh-TW`
+- **成品圖:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1237_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1237_0.jpg" width="480" referrerpolicy="no-referrer">
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1237_1.jpg" width="480" referrerpolicy="no-referrer">
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1237_2.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+由 ChatGPT 生成的 GPT 圖像 2.5。
+
+#### 提示詞
+
+```text
+GPT image 2.5 on ChatGPT.
+
+Prompt.
+
+{
+  "task": "Create a premium, photorealistic commercial beverage advertising poster using the user's custom inputs.",
+
+  "format": {
+    "aspect_ratio": "3:4",
+    "orientation": "Vertical",
+    "quality": "Ultra high resolution",
+```
+
+### No. 275: 史詩召喚陣戰鬥場景
+
+- **分類:** `風格與理解力`
+- **來源:** `x`
+- **作者:** Mainstream Madness
+- **語言:** `zh-TW`
+- **成品圖:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1240_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1240_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+在岩漿科德利安的召喚
+經過數日的炮擊後，Iridian 第334部隊終於攻入了叛軍總督的宮殿，確信叛亂已經結束。
+
+#### 提示詞
+
+```text
+The Summoning at Magma Cordelian
+After days of artillery, the Iridian 334th finally broke into the rebel governor's palace, sure the insurrection was finished. Then their psykers looked down at the great hall floor and understood too late: the whole palace was a summoning circle.
+```
+
 <a id="category-4"></a>
 
 ### 複雜版式與文字 (68)
@@ -10682,4 +10740,4 @@ npx tsc --noEmit
 
 > 所有提示詞僅用於學習、整理與檢索。如有內容需要移除，請提交 issue。
 
-> 此 README 為自動生成。 2026-12-09.
+> 此 README 為自動生成。 2026-12-10.

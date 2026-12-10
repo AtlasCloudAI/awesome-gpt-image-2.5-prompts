@@ -15606,5 +15606,81 @@
       ],
       "video": ""
     }
+  },
+  {
+    "id": 1237,
+    "title": "Premium Fotorealistische Drankadvertentieposter",
+    "description": "GPT-afbeelding 2.5 op ChatGPT.",
+    "prompt": "GPT image 2.5 on ChatGPT.\n\nPrompt.\n\n{\n  \"task\": \"Create a premium, photorealistic commercial beverage advertising poster using the user's custom inputs.\",\n\n  \"format\": {\n    \"aspect_ratio\": \"3:4\",\n    \"orientation\": \"Vertical\",\n    \"quality\": \"Ultra high resolution\",",
+    "original_prompt": "GPT image 2.5 on ChatGPT.\n\nPrompt.\n\n{\n  \"task\": \"Create a premium, photorealistic commercial beverage advertising poster using the user's custom inputs.\",\n\n  \"format\": {\n    \"aspect_ratio\": \"3:4\",\n    \"orientation\": \"Vertical\",\n    \"quality\": \"Ultra high resolution\",",
+    "translated_prompt": "",
+    "source_link": "https://x.com/miraa6o/status/2130556820733485105",
+    "source_published_at": "2026-12-09T06:55:04.000Z",
+    "source_platform": "x",
+    "author_name": "@NexoraAI",
+    "author_link": "https://x.com/miraa6o",
+    "language": "nl",
+    "likes": 1,
+    "results_count": 0,
+    "need_reference_images": false,
+    "prompt_categories": [
+      "Style & Intelligence"
+    ],
+    "remote_images": [
+      "https://static.atlascloud.ai/prompt/gpt-image-2-5/1237_0.jpg",
+      "https://static.atlascloud.ai/prompt/gpt-image-2-5/1237_1.jpg",
+      "https://static.atlascloud.ai/prompt/gpt-image-2-5/1237_2.jpg"
+    ],
+    "x_meta": {
+      "tweet_id": "2130556820733485105",
+      "confidence": "low",
+      "prompt_kind": "raw"
+    },
+    "category": "Style & Intelligence",
+    "sort_order": 523,
+    "local_media": {
+      "images": [
+        "media/gpt-image-2-5/1237_0.jpg",
+        "media/gpt-image-2-5/1237_1.jpg",
+        "media/gpt-image-2-5/1237_2.jpg"
+      ],
+      "video": ""
+    }
+  },
+  {
+    "id": 1240,
+    "title": "Epische Oproepcirkel Gevechtsscène",
+    "description": "De Oproeping bij Magma Cordelian\nNa dagenlang artillerievuur brak de Iridiaanse 334e eindelijk binnen in het paleis van de rebellen-gouverneur, ervan overtuigd dat de opstand voorbij was.",
+    "prompt": "The Summoning at Magma Cordelian\nAfter days of artillery, the Iridian 334th finally broke into the rebel governor's palace, sure the insurrection was finished. Then their psykers looked down at the great hall floor and understood too late: the whole palace was a summoning circle.",
+    "original_prompt": "The Summoning at Magma Cordelian\nAfter days of artillery, the Iridian 334th finally broke into the rebel governor's palace, sure the insurrection was finished. Then their psykers looked down at the great hall floor and understood too late: the whole palace was a summoning circle.",
+    "translated_prompt": "",
+    "source_link": "https://x.com/HairnetNation/status/2130543714330423498",
+    "source_published_at": "2026-12-09T06:02:59.000Z",
+    "source_platform": "x",
+    "author_name": "Mainstream Madness",
+    "author_link": "https://x.com/HairnetNation",
+    "language": "nl",
+    "likes": 3,
+    "results_count": 0,
+    "need_reference_images": false,
+    "prompt_categories": [
+      "Style & Intelligence"
+    ],
+    "remote_images": [
+      "https://static.atlascloud.ai/prompt/gpt-image-2-5/1240_0.jpg"
+    ],
+    "x_meta": {
+      "tweet_id": "2130543714330423498",
+      "confidence": "low",
+      "prompt_kind": "raw"
+    },
+    "category": "Style & Intelligence",
+    "sort_order": 524,
+    "local_media": {
+      "images": [
+        "media/gpt-image-2-5/1240_0.jpg"
+      ],
+      "video": ""
+    }
   }
 ]

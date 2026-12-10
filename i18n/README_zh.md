@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-gpt-image-2.5-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-436%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-438%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 
 | [浏览提示词](https://www.atlascloud.ai/prompts-hub/gpt-image-2-5-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts&locale=zh-CN) | [提交提示词](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) | [获取 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ GPT Image 2.5(官方名 ChatGPT Images 2.5,2026-09-08 发布)是 OpenAI 的图�
 
 | 指标 | 数量 |
 |--------|-------|
-| 提示词总数 | **436** |
+| 提示词总数 | **438** |
 | 分类数 | **4** |
-| 预览图数 | **436** |
-| 最后更新 | **2026-12-09** |
+| 预览图数 | **438** |
+| 最后更新 | **2026-12-10** |
 
 <a id="browse-by-category"></a>
 
@@ -114,7 +114,7 @@ GPT Image 2.5(官方名 ChatGPT Images 2.5,2026-09-08 发布)是 OpenAI 的图�
 
 - [`参考图保真`](#category-1): **78**
 - [`精准编辑`](#category-2): **17**
-- [`风格与理解力`](#category-3): **273**
+- [`风格与理解力`](#category-3): **275**
 - [`复杂版式与文字`](#category-4): **68**
 
 <a id="all-prompts"></a>
@@ -2363,7 +2363,7 @@ Photorealistic contact shadows and fabric texture.
 
 <a id="category-3"></a>
 
-### 风格与理解力 (273)
+### 风格与理解力 (275)
 
 ### No. 1: 赛博朋克夜都市
 
@@ -8888,6 +8888,64 @@ After He Passed
 He never looked down. He didn't stop, didn't notice, didn't care. He just walked through the block the way a man walks through tall grass, and when he was gone the street was left with nothing but fire, ash and the sound of a burst water main. A man crawls out of
 ```
 
+### No. 274: 高级逼真饮料广告海报
+
+- **分类:** `风格与理解力`
+- **来源:** `x`
+- **作者:** @NexoraAI
+- **语言:** `zh`
+- **成品图:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1237_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1237_0.jpg" width="480" referrerpolicy="no-referrer">
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1237_1.jpg" width="480" referrerpolicy="no-referrer">
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1237_2.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+在 ChatGPT 上使用 GPT image 2.5 生成。
+
+#### 提示词
+
+```text
+GPT image 2.5 on ChatGPT.
+
+Prompt.
+
+{
+  "task": "Create a premium, photorealistic commercial beverage advertising poster using the user's custom inputs.",
+
+  "format": {
+    "aspect_ratio": "3:4",
+    "orientation": "Vertical",
+    "quality": "Ultra high resolution",
+```
+
+### No. 275: 史诗召唤法阵战斗场景
+
+- **分类:** `风格与理解力`
+- **来源:** `x`
+- **作者:** Mainstream Madness
+- **语言:** `zh`
+- **成品图:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1240_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1240_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+在岩浆科德利安的召唤
+经过数日的炮击，伊里迪安第334部队终于攻入了叛军总督的宫殿，确信叛乱已经结束。
+
+#### 提示词
+
+```text
+The Summoning at Magma Cordelian
+After days of artillery, the Iridian 334th finally broke into the rebel governor's palace, sure the insurrection was finished. Then their psykers looked down at the great hall floor and understood too late: the whole palace was a summoning circle.
+```
+
 <a id="category-4"></a>
 
 ### 复杂版式与文字 (68)
@@ -10682,4 +10740,4 @@ npx tsc --noEmit
 
 > 所有提示词仅用于学习、整理和检索。如有内容需要移除，请提交 issue。
 
-> 此 README 为自动生成。 2026-12-09.
+> 此 README 为自动生成。 2026-12-10.

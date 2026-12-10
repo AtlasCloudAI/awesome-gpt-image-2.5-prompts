@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-gpt-image-2.5-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-436%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-438%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 
 | [Browse prompts](https://www.atlascloud.ai/prompts-hub/gpt-image-2-5-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ Every record keeps its category, source, author, source link, input references a
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **436** |
+| Total Prompts | **438** |
 | Categories | **4** |
-| Preview Images | **436** |
-| Last Updated | **2026-12-09** |
+| Preview Images | **438** |
+| Last Updated | **2026-12-10** |
 
 <a id="browse-by-category"></a>
 
@@ -114,7 +114,7 @@ Every record keeps its category, source, author, source link, input references a
 
 - [`Reference Fidelity`](#category-1): **78**
 - [`Precision Editing`](#category-2): **17**
-- [`Style & Intelligence`](#category-3): **273**
+- [`Style & Intelligence`](#category-3): **275**
 - [`Layout & Typography`](#category-4): **68**
 
 <a id="all-prompts"></a>
@@ -2363,7 +2363,7 @@ Photorealistic contact shadows and fabric texture.
 
 <a id="category-3"></a>
 
-### Style & Intelligence (273)
+### Style & Intelligence (275)
 
 ### No. 1: Cyberpunk Metropolis At Night
 
@@ -8888,6 +8888,64 @@ After He Passed
 He never looked down. He didn't stop, didn't notice, didn't care. He just walked through the block the way a man walks through tall grass, and when he was gone the street was left with nothing but fire, ash and the sound of a burst water main. A man crawls out of
 ```
 
+### No. 274: Premium fotorealistisches Getränke-Werbeplakat
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** @NexoraAI
+- **Language:** `de`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1237_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1237_0.jpg" width="480" referrerpolicy="no-referrer">
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1237_1.jpg" width="480" referrerpolicy="no-referrer">
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1237_2.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+GPT Bild 2.5 auf ChatGPT.
+
+#### Prompt
+
+```text
+GPT image 2.5 on ChatGPT.
+
+Prompt.
+
+{
+  "task": "Create a premium, photorealistic commercial beverage advertising poster using the user's custom inputs.",
+
+  "format": {
+    "aspect_ratio": "3:4",
+    "orientation": "Vertical",
+    "quality": "Ultra high resolution",
+```
+
+### No. 275: Epische Beschwörungskreis-Kampfszene
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Mainstream Madness
+- **Language:** `de`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1240_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1240_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+Die Beschwörung bei Magma Cordelian
+Nach Tagen Artilleriebeschuss brach die Iridian 334th schließlich in den Palast des rebellischen Gouverneurs ein, überzeugt, dass der Aufstand beendet war.
+
+#### Prompt
+
+```text
+The Summoning at Magma Cordelian
+After days of artillery, the Iridian 334th finally broke into the rebel governor's palace, sure the insurrection was finished. Then their psykers looked down at the great hall floor and understood too late: the whole palace was a summoning circle.
+```
+
 <a id="category-4"></a>
 
 ### Layout & Typography (68)
@@ -10682,4 +10740,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-12-09.
+> This README is auto-generated. 2026-12-10.
