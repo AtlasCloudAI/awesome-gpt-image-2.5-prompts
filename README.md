@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-gpt-image-2.5-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-438%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-439%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 
 | [Browse prompts](https://www.atlascloud.ai/prompts-hub/gpt-image-2-5-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ Every record keeps its category, source, author, source link, input references a
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **438** |
+| Total Prompts | **439** |
 | Categories | **4** |
-| Preview Images | **438** |
-| Last Updated | **2026-12-10** |
+| Preview Images | **439** |
+| Last Updated | **2026-12-11** |
 
 <a id="browse-by-category"></a>
 
@@ -115,7 +115,7 @@ Every record keeps its category, source, author, source link, input references a
 - [`Reference Fidelity`](#category-1): **78**
 - [`Precision Editing`](#category-2): **17**
 - [`Style & Intelligence`](#category-3): **275**
-- [`Layout & Typography`](#category-4): **68**
+- [`Layout & Typography`](#category-4): **69**
 
 <a id="all-prompts"></a>
 
@@ -8948,7 +8948,7 @@ After days of artillery, the Iridian 334th finally broke into the rebel governor
 
 <a id="category-4"></a>
 
-### Layout & Typography (68)
+### Layout & Typography (69)
 
 ### No. 1: Retro Minimalist Motivational Poster Grid
 
@@ -10526,6 +10526,41 @@ A prompt to generate a 2x2 grid of heroic illustrated tribute posters for four d
 2x2 grid, 9:16, 4 goat chess players who passed away [SUBJECT] :: single standalone vertical tribute poster, not a grid    Create a heroic illustrated legacy poster for [SUBJECT], showing
 ```
 
+### No. 69: Red Scarf Animation Storyboard Design
+
+- **Category:** `Layout & Typography`
+- **Source:** `x`
+- **Author:** Andy
+- **Language:** `en`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1243_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1243_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+用 Token360 · GPT Image 2.5 Flare
+
+提示词 👇
+
+一张单画幅竖版动画前期制作分镜板，为原创情感向3D动画短片《红围巾》设计。
+
+#### Prompt
+
+```text
+用 Token360 · GPT Image 2.5 Flare
+
+提示词 👇
+
+一张单画幅竖版动画前期制作分镜板，为原创情感向3D动画短片《红围巾》设计。
+画面须为单张图片，同时包含：
+1. 一张角色设计稿
+2. 一页电影分镜故事板
+重要：
+角色设计必须完全原创。
+```
+
 <a id="featured-prompts"></a>
 
 ## 🔥 Featured Prompts
@@ -10740,4 +10775,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-12-10.
+> This README is auto-generated. 2026-12-11.

@@ -15682,5 +15682,41 @@
       ],
       "video": ""
     }
+  },
+  {
+    "id": 1243,
+    "title": "Conception du Storyboard pour l'Animation 'Écharpe Rouge'",
+    "description": "Utilisation de Token360 · GPT Image 2.5 Flare\n\nPrompt ci-dessous 👇\n\nUn storyboard de pré-production en format vertical à cadre unique, conçu pour le court métrage d'animation 3D émotionnel original 'Écharpe Rouge'.",
+    "prompt": "用 Token360 · GPT Image 2.5 Flare\n\n提示词 👇\n\n一张单画幅竖版动画前期制作分镜板，为原创情感向3D动画短片《红围巾》设计。\n画面须为单张图片，同时包含：\n1. 一张角色设计稿\n2. 一页电影分镜故事板\n重要：\n角色设计必须完全原创。",
+    "original_prompt": "用 Token360 · GPT Image 2.5 Flare\n\n提示词 👇\n\n一张单画幅竖版动画前期制作分镜板，为原创情感向3D动画短片《红围巾》设计。\n画面须为单张图片，同时包含：\n1. 一张角色设计稿\n2. 一页电影分镜故事板\n重要：\n角色设计必须完全原创。",
+    "translated_prompt": "",
+    "source_link": "https://x.com/Andy4aicreate/status/2131140401469743168",
+    "source_published_at": "2026-12-10T21:34:01.000Z",
+    "source_platform": "x",
+    "author_name": "Andy",
+    "author_link": "https://x.com/Andy4aicreate",
+    "language": "fr",
+    "likes": 2,
+    "results_count": 0,
+    "need_reference_images": false,
+    "prompt_categories": [
+      "Layout & Typography"
+    ],
+    "remote_images": [
+      "https://static.atlascloud.ai/prompt/gpt-image-2-5/1243_0.jpg"
+    ],
+    "x_meta": {
+      "tweet_id": "2131140401469743168",
+      "confidence": "low",
+      "prompt_kind": "raw"
+    },
+    "category": "Layout & Typography",
+    "sort_order": 525,
+    "local_media": {
+      "images": [
+        "media/gpt-image-2-5/1243_0.jpg"
+      ],
+      "video": ""
+    }
   }
 ]
