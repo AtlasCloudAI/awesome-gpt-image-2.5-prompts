@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-gpt-image-2.5-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-439%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-443%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 
 | [Browse prompts](https://www.atlascloud.ai/prompts-hub/gpt-image-2-5-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ Every record keeps its category, source, author, source link, input references a
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **439** |
+| Total Prompts | **443** |
 | Categories | **4** |
-| Preview Images | **439** |
-| Last Updated | **2026-12-11** |
+| Preview Images | **443** |
+| Last Updated | **2026-12-12** |
 
 <a id="browse-by-category"></a>
 
@@ -114,8 +114,8 @@ Every record keeps its category, source, author, source link, input references a
 
 - [`Reference Fidelity`](#category-1): **78**
 - [`Precision Editing`](#category-2): **17**
-- [`Style & Intelligence`](#category-3): **275**
-- [`Layout & Typography`](#category-4): **69**
+- [`Style & Intelligence`](#category-3): **278**
+- [`Layout & Typography`](#category-4): **70**
 
 <a id="all-prompts"></a>
 
@@ -2363,7 +2363,7 @@ Photorealistic contact shadows and fabric texture.
 
 <a id="category-3"></a>
 
-### Style & Intelligence (275)
+### Style & Intelligence (278)
 
 ### No. 1: Cyberpunk Metropolis At Night
 
@@ -8946,9 +8946,79 @@ The Summoning at Magma Cordelian
 After days of artillery, the Iridian 334th finally broke into the rebel governor's palace, sure the insurrection was finished. Then their psykers looked down at the great hall floor and understood too late: the whole palace was a summoning circle.
 ```
 
+### No. 276: 통나무 오두막의 단면도 일러스트
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Sparkian
+- **Language:** `ko`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1245_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1245_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+Sparkian의 GPT Image 2.5 Flare로 생성된 AI 이미지.
+
+#### Prompt
+
+```text
+"A clean cutaway illustration of a two-story timber cabin showing the kitchen, the loft and a wood stove. Isometric view, soft shadows, white background, no text."
+```
+
+### No. 277: 신비한 숲의 마녀 일러스트
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Yeti Images
+- **Language:** `ko`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1251_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1251_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+🧠모델: gpt-image-2.5-flare
+📷프롬프트: 신비한 숲의 마녀. 은빛 머리에 빛나는 녹색 눈동자. 떠다니는 지팡이와 보라색 망토. 신비로운 빛이 그녀를 비춘다.
+
+#### Prompt
+
+```text
+🧠モデル: gpt-image-2.5-flare
+📷プロンプト: 神秘な森の魔女。銀髪に光る緑の瞳。浮遊する杖と紫のマント。神秘的な光が彼女を照らす。
+```
+
+### No. 278: 통나무 오두막의 단면도 일러스트
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Chandan Kumar
+- **Language:** `ko`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1252_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1252_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+아무도 이 오두막을 그리지 않았다.
+
+#### Prompt
+
+```text
+Nobody drew this cabin. GPT Image 2.5 Flare on Sparkian:
+
+"A clean cutaway illustration of a two-story timber cabin showing the kitchen, the loft and a wood stove. Isometric view, soft shadows, white background, no text."
+```
+
 <a id="category-4"></a>
 
-### Layout & Typography (69)
+### Layout & Typography (70)
 
 ### No. 1: Retro Minimalist Motivational Poster Grid
 
@@ -10561,6 +10631,34 @@ Token360 · GPT Image 2.5 Flare를 사용하여 제작되었습니다.
 角色设计必须完全原创。
 ```
 
+### No. 70: 스위스 스타일 재즈 페스티벌 포스터
+
+- **Category:** `Layout & Typography`
+- **Source:** `x`
+- **Author:** Super Prompts
+- **Language:** `ko`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1248_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1248_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+이 샷의 배경에 있는 GPT Image 2.5 프롬프트:
+
+"가상의 페스티벌 'LUZERN JAZZ NIGHTS 1968'을 위한 스위스 국제 스타일 포스터: 엄격한 모듈식 그리드, 큰 비대칭 구성의 오버랩"
+
+#### Prompt
+
+```text
+The GPT Image 2.5 prompt behind this shot:
+
+"Swiss International Style poster for a fictional festival called 'LUZERN JAZZ NIGHTS 1968': a strict modular grid, a large asymmetric composition of overlapping circles and bars suggesting a trumpet…"
+
+Bookmark it before you lose it.
+```
+
 <a id="featured-prompts"></a>
 
 ## 🔥 Featured Prompts
@@ -10775,4 +10873,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-12-11.
+> This README is auto-generated. 2026-12-12.

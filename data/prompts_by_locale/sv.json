@@ -15718,5 +15718,149 @@
       ],
       "video": ""
     }
+  },
+  {
+    "id": 1245,
+    "title": "Genomskärningsillustration av en timmerstuga",
+    "description": "AI-bild skapad av GPT Image 2.5 Flare på Sparkian.",
+    "prompt": "\"A clean cutaway illustration of a two-story timber cabin showing the kitchen, the loft and a wood stove. Isometric view, soft shadows, white background, no text.\"",
+    "original_prompt": "\"A clean cutaway illustration of a two-story timber cabin showing the kitchen, the loft and a wood stove. Isometric view, soft shadows, white background, no text.\"\n\nhttps://t.co/7L0wHNvay8 https://t.co/1qMJJ3WTZ2",
+    "translated_prompt": "",
+    "source_link": "https://x.com/SparkianAI/status/2131433838685425989",
+    "source_published_at": "2026-12-11T17:00:01.000Z",
+    "source_platform": "x",
+    "author_name": "Sparkian",
+    "author_link": "https://x.com/SparkianAI",
+    "language": "sv",
+    "likes": 0,
+    "results_count": 0,
+    "need_reference_images": false,
+    "prompt_categories": [
+      "Style & Intelligence"
+    ],
+    "remote_images": [
+      "https://static.atlascloud.ai/prompt/gpt-image-2-5/1245_0.jpg"
+    ],
+    "x_meta": {
+      "tweet_id": "2131433838685425989",
+      "confidence": "medium",
+      "prompt_kind": "keyword"
+    },
+    "category": "Style & Intelligence",
+    "sort_order": 526,
+    "local_media": {
+      "images": [
+        "media/gpt-image-2-5/1245_0.jpg"
+      ],
+      "video": ""
+    }
+  },
+  {
+    "id": 1248,
+    "title": "Affisch för jazzfestival i schweizisk stil",
+    "description": "GPT Image 2.5-prompten bakom denna bild:\n\n\"Schweizisk internationell stil-affisch för en fiktiv festival kallad 'LUZERN JAZZ NIGHTS 1968': ett strikt modulärt rutnät, en stor asymmetrisk komposition av överla",
+    "prompt": "The GPT Image 2.5 prompt behind this shot:\n\n\"Swiss International Style poster for a fictional festival called 'LUZERN JAZZ NIGHTS 1968': a strict modular grid, a large asymmetric composition of overlapping circles and bars suggesting a trumpet…\"\n\nBookmark it before you lose it.",
+    "original_prompt": "The GPT Image 2.5 prompt behind this shot:\n\n\"Swiss International Style poster for a fictional festival called 'LUZERN JAZZ NIGHTS 1968': a strict modular grid, a large asymmetric composition of overlapping circles and bars suggesting a trumpet…\"\n\nBookmark it before you lose it.",
+    "translated_prompt": "",
+    "source_link": "https://x.com/superpromptspro/status/2131328416083284196",
+    "source_published_at": "2026-12-11T10:01:07.000Z",
+    "source_platform": "x",
+    "author_name": "Super Prompts",
+    "author_link": "https://x.com/superpromptspro",
+    "language": "sv",
+    "likes": 1,
+    "results_count": 0,
+    "need_reference_images": false,
+    "prompt_categories": [
+      "Layout & Typography"
+    ],
+    "remote_images": [
+      "https://static.atlascloud.ai/prompt/gpt-image-2-5/1248_0.jpg"
+    ],
+    "x_meta": {
+      "tweet_id": "2131328416083284196",
+      "confidence": "low",
+      "prompt_kind": "raw"
+    },
+    "category": "Layout & Typography",
+    "sort_order": 527,
+    "local_media": {
+      "images": [
+        "media/gpt-image-2-5/1248_0.jpg"
+      ],
+      "video": ""
+    }
+  },
+  {
+    "id": 1251,
+    "title": "Illustration av en mystisk skogshäxa",
+    "description": "🧠Modell: gpt-image-2.5-flare\n📷Prompt: Mystisk skogshäxa. Silverhår med glödande gröna ögon. Svävande stav och lila mantel. Mystiskt ljus belyser henne.",
+    "prompt": "🧠モデル: gpt-image-2.5-flare\n📷プロンプト: 神秘な森の魔女。銀髪に光る緑の瞳。浮遊する杖と紫のマント。神秘的な光が彼女を照らす。",
+    "original_prompt": "🧠モデル: gpt-image-2.5-flare\n📷プロンプト: 神秘な森の魔女。銀髪に光る緑の瞳。浮遊する杖と紫のマント。神秘的な光が彼女を照らす。\n#aiart",
+    "translated_prompt": "",
+    "source_link": "https://x.com/Yeti_Images/status/2131547079742836948",
+    "source_published_at": "2026-12-12T00:30:00.000Z",
+    "source_platform": "x",
+    "author_name": "Yeti Images",
+    "author_link": "https://x.com/Yeti_Images",
+    "language": "sv",
+    "likes": 1,
+    "results_count": 0,
+    "need_reference_images": false,
+    "prompt_categories": [
+      "Style & Intelligence"
+    ],
+    "remote_images": [
+      "https://static.atlascloud.ai/prompt/gpt-image-2-5/1251_0.jpg"
+    ],
+    "x_meta": {
+      "tweet_id": "2131547079742836948",
+      "confidence": "low",
+      "prompt_kind": "raw"
+    },
+    "category": "Style & Intelligence",
+    "sort_order": 528,
+    "local_media": {
+      "images": [
+        "media/gpt-image-2-5/1251_0.jpg"
+      ],
+      "video": ""
+    }
+  },
+  {
+    "id": 1252,
+    "title": "Genomskärningsillustration av en timmerstuga",
+    "description": "Ingen ritade denna stuga.",
+    "prompt": "Nobody drew this cabin. GPT Image 2.5 Flare on Sparkian:\n\n\"A clean cutaway illustration of a two-story timber cabin showing the kitchen, the loft and a wood stove. Isometric view, soft shadows, white background, no text.\"",
+    "original_prompt": "Nobody drew this cabin. GPT Image 2.5 Flare on Sparkian:\n\n\"A clean cutaway illustration of a two-story timber cabin showing the kitchen, the loft and a wood stove. Isometric view, soft shadows, white background, no text.\"",
+    "translated_prompt": "",
+    "source_link": "https://x.com/ConnectCK/status/2131358341658226810",
+    "source_published_at": "2026-12-11T12:00:02.000Z",
+    "source_platform": "x",
+    "author_name": "Chandan Kumar",
+    "author_link": "https://x.com/ConnectCK",
+    "language": "sv",
+    "likes": 0,
+    "results_count": 0,
+    "need_reference_images": false,
+    "prompt_categories": [
+      "Style & Intelligence"
+    ],
+    "remote_images": [
+      "https://static.atlascloud.ai/prompt/gpt-image-2-5/1252_0.jpg"
+    ],
+    "x_meta": {
+      "tweet_id": "2131358341658226810",
+      "confidence": "low",
+      "prompt_kind": "raw"
+    },
+    "category": "Style & Intelligence",
+    "sort_order": 529,
+    "local_media": {
+      "images": [
+        "media/gpt-image-2-5/1252_0.jpg"
+      ],
+      "video": ""
+    }
   }
 ]

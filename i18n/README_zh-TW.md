@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-gpt-image-2.5-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-439%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-443%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 
 | [瀏覽提示詞](https://www.atlascloud.ai/prompts-hub/gpt-image-2-5-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts&locale=zh-TW) | [提交提示詞](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) | [取得 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ GPT Image 2.5(官方名 ChatGPT Images 2.5,2026-09-08 發布)是 OpenAI 的圖�
 
 | 指標 | 數量 |
 |--------|-------|
-| 提示詞總數 | **439** |
+| 提示詞總數 | **443** |
 | 分類數 | **4** |
-| 預覽圖數 | **439** |
-| 最後更新 | **2026-12-11** |
+| 預覽圖數 | **443** |
+| 最後更新 | **2026-12-12** |
 
 <a id="browse-by-category"></a>
 
@@ -114,8 +114,8 @@ GPT Image 2.5(官方名 ChatGPT Images 2.5,2026-09-08 發布)是 OpenAI 的圖�
 
 - [`參考圖保真`](#category-1): **78**
 - [`精準編輯`](#category-2): **17**
-- [`風格與理解力`](#category-3): **275**
-- [`複雜版式與文字`](#category-4): **69**
+- [`風格與理解力`](#category-3): **278**
+- [`複雜版式與文字`](#category-4): **70**
 
 <a id="all-prompts"></a>
 
@@ -2363,7 +2363,7 @@ Photorealistic contact shadows and fabric texture.
 
 <a id="category-3"></a>
 
-### 風格與理解力 (275)
+### 風格與理解力 (278)
 
 ### No. 1: 夜間賽博龐克大都會
 
@@ -8946,9 +8946,79 @@ The Summoning at Magma Cordelian
 After days of artillery, the Iridian 334th finally broke into the rebel governor's palace, sure the insurrection was finished. Then their psykers looked down at the great hall floor and understood too late: the whole palace was a summoning circle.
 ```
 
+### No. 276: 木屋剖面插圖
+
+- **分類:** `風格與理解力`
+- **來源:** `x`
+- **作者:** Sparkian
+- **語言:** `zh-TW`
+- **成品圖:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1245_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1245_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+由 GPT Image 2.5 Flare 在 Sparkian 上生成的 AI 圖像。
+
+#### 提示詞
+
+```text
+"A clean cutaway illustration of a two-story timber cabin showing the kitchen, the loft and a wood stove. Isometric view, soft shadows, white background, no text."
+```
+
+### No. 277: 神秘森林女巫插圖
+
+- **分類:** `風格與理解力`
+- **來源:** `x`
+- **作者:** Yeti Images
+- **語言:** `zh-TW`
+- **成品圖:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1251_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1251_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+🧠模型：gpt-image-2.5-flare
+📷提示：神秘森林女巫。銀髮閃爍綠瞳。漂浮的魔杖與紫色斗篷。神秘光芒照耀著她。
+
+#### 提示詞
+
+```text
+🧠モデル: gpt-image-2.5-flare
+📷プロンプト: 神秘な森の魔女。銀髪に光る緑の瞳。浮遊する杖と紫のマント。神秘的な光が彼女を照らす。
+```
+
+### No. 278: 木屋剖面插圖
+
+- **分類:** `風格與理解力`
+- **來源:** `x`
+- **作者:** Chandan Kumar
+- **語言:** `zh-TW`
+- **成品圖:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1252_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1252_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+沒有人繪製這間木屋。
+
+#### 提示詞
+
+```text
+Nobody drew this cabin. GPT Image 2.5 Flare on Sparkian:
+
+"A clean cutaway illustration of a two-story timber cabin showing the kitchen, the loft and a wood stove. Isometric view, soft shadows, white background, no text."
+```
+
 <a id="category-4"></a>
 
-### 複雜版式與文字 (69)
+### 複雜版式與文字 (70)
 
 ### No. 1: 復古極簡勵志海報網格
 
@@ -10561,6 +10631,34 @@ No watermarks, no logos.
 角色设计必须完全原创。
 ```
 
+### No. 70: 瑞士風格爵士音樂節海報
+
+- **分類:** `複雜版式與文字`
+- **來源:** `x`
+- **作者:** Super Prompts
+- **語言:** `zh-TW`
+- **成品圖:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1248_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1248_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+這張圖像背後的 GPT Image 2.5 提示：
+
+「為虛構節日 'LUZERN JAZZ NIGHTS 1968' 設計的瑞士國際風格海報：嚴格的模組化網格，一個大型不對稱構圖，覆蓋...
+
+#### 提示詞
+
+```text
+The GPT Image 2.5 prompt behind this shot:
+
+"Swiss International Style poster for a fictional festival called 'LUZERN JAZZ NIGHTS 1968': a strict modular grid, a large asymmetric composition of overlapping circles and bars suggesting a trumpet…"
+
+Bookmark it before you lose it.
+```
+
 <a id="featured-prompts"></a>
 
 ## 🔥 精選提示詞
@@ -10775,4 +10873,4 @@ npx tsc --noEmit
 
 > 所有提示詞僅用於學習、整理與檢索。如有內容需要移除，請提交 issue。
 
-> 此 README 為自動生成。 2026-12-11.
+> 此 README 為自動生成。 2026-12-12.
