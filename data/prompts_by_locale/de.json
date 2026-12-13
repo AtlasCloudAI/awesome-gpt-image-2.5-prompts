@@ -15862,5 +15862,41 @@
       ],
       "video": ""
     }
+  },
+  {
+    "id": 1255,
+    "title": "Animations-Storyboard-Design 'Verlorener Drachen'",
+    "description": "Mit Token360 · GPT Image 2.5 Flare\n\nPrompt 👇\n\nEin einziges Bild im Hochformat für das Pre-Production-Storyboard einer Animation, entworfen für den originalen Kurzfilm 'Der verlorene Drachen'.",
+    "prompt": "用 Token360 · GPT Image 2.5 Flare\n\n提示词 👇\n\n一张单画幅竖版动画前期制作分镜板，为原创短片《遗失的风筝》设计。\n\n画面须为一张合成图片，包含两个部分：\n1. 角色设计稿\n2. 电影分镜故事板页\n\n重要：\n必须创作完全原创的动画角色。\n不得模仿任何已有版权的动画角色或具体影片。",
+    "original_prompt": "用 Token360 · GPT Image 2.5 Flare\n\n提示词 👇\n\n一张单画幅竖版动画前期制作分镜板，为原创短片《遗失的风筝》设计。\n\n画面须为一张合成图片，包含两个部分：\n1. 角色设计稿\n2. 电影分镜故事板页\n\n重要：\n必须创作完全原创的动画角色。\n不得模仿任何已有版权的动画角色或具体影片。",
+    "translated_prompt": "",
+    "source_link": "https://x.com/Andy4aicreate/status/2131862638309114339",
+    "source_published_at": "2026-12-12T21:23:55.000Z",
+    "source_platform": "x",
+    "author_name": "Andy",
+    "author_link": "https://x.com/Andy4aicreate",
+    "language": "de",
+    "likes": 0,
+    "results_count": 0,
+    "need_reference_images": false,
+    "prompt_categories": [
+      "Layout & Typography"
+    ],
+    "remote_images": [
+      "https://static.atlascloud.ai/prompt/gpt-image-2-5/1255_0.jpg"
+    ],
+    "x_meta": {
+      "tweet_id": "2131862638309114339",
+      "confidence": "low",
+      "prompt_kind": "raw"
+    },
+    "category": "Layout & Typography",
+    "sort_order": 530,
+    "local_media": {
+      "images": [
+        "media/gpt-image-2-5/1255_0.jpg"
+      ],
+      "video": ""
+    }
   }
 ]

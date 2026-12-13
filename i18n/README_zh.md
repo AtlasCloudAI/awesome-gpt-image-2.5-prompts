@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-gpt-image-2.5-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-443%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-444%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 
 | [浏览提示词](https://www.atlascloud.ai/prompts-hub/gpt-image-2-5-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts&locale=zh-CN) | [提交提示词](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) | [获取 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ GPT Image 2.5(官方名 ChatGPT Images 2.5,2026-09-08 发布)是 OpenAI 的图�
 
 | 指标 | 数量 |
 |--------|-------|
-| 提示词总数 | **443** |
+| 提示词总数 | **444** |
 | 分类数 | **4** |
-| 预览图数 | **443** |
-| 最后更新 | **2026-12-12** |
+| 预览图数 | **444** |
+| 最后更新 | **2026-12-13** |
 
 <a id="browse-by-category"></a>
 
@@ -115,7 +115,7 @@ GPT Image 2.5(官方名 ChatGPT Images 2.5,2026-09-08 发布)是 OpenAI 的图�
 - [`参考图保真`](#category-1): **78**
 - [`精准编辑`](#category-2): **17**
 - [`风格与理解力`](#category-3): **278**
-- [`复杂版式与文字`](#category-4): **70**
+- [`复杂版式与文字`](#category-4): **71**
 
 <a id="all-prompts"></a>
 
@@ -9018,7 +9018,7 @@ Nobody drew this cabin. GPT Image 2.5 Flare on Sparkian:
 
 <a id="category-4"></a>
 
-### 复杂版式与文字 (70)
+### 复杂版式与文字 (71)
 
 ### No. 1: 复古极简励志海报网格
 
@@ -10659,6 +10659,44 @@ The GPT Image 2.5 prompt behind this shot:
 Bookmark it before you lose it.
 ```
 
+### No. 71: 遗失的风筝动画故事板设计
+
+- **分类:** `复杂版式与文字`
+- **来源:** `x`
+- **作者:** Andy
+- **语言:** `zh`
+- **成品图:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1255_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1255_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+用 Token360 · GPT Image 2.5 Flare
+
+提示词 👇
+
+一张单画幅竖版动画前期制作分镜板，为原创短片《遗失的风筝》设计。
+
+#### 提示词
+
+```text
+用 Token360 · GPT Image 2.5 Flare
+
+提示词 👇
+
+一张单画幅竖版动画前期制作分镜板，为原创短片《遗失的风筝》设计。
+
+画面须为一张合成图片，包含两个部分：
+1. 角色设计稿
+2. 电影分镜故事板页
+
+重要：
+必须创作完全原创的动画角色。
+不得模仿任何已有版权的动画角色或具体影片。
+```
+
 <a id="featured-prompts"></a>
 
 ## 🔥 精选提示词
@@ -10873,4 +10911,4 @@ npx tsc --noEmit
 
 > 所有提示词仅用于学习、整理和检索。如有内容需要移除，请提交 issue。
 
-> 此 README 为自动生成。 2026-12-12.
+> 此 README 为自动生成。 2026-12-13.

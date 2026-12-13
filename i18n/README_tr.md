@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-gpt-image-2.5-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-443%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-444%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 
 | [Browse prompts](https://www.atlascloud.ai/prompts-hub/gpt-image-2-5-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ Every record keeps its category, source, author, source link, input references a
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **443** |
+| Total Prompts | **444** |
 | Categories | **4** |
-| Preview Images | **443** |
-| Last Updated | **2026-12-12** |
+| Preview Images | **444** |
+| Last Updated | **2026-12-13** |
 
 <a id="browse-by-category"></a>
 
@@ -115,7 +115,7 @@ Every record keeps its category, source, author, source link, input references a
 - [`Reference Fidelity`](#category-1): **78**
 - [`Precision Editing`](#category-2): **17**
 - [`Style & Intelligence`](#category-3): **278**
-- [`Layout & Typography`](#category-4): **70**
+- [`Layout & Typography`](#category-4): **71**
 
 <a id="all-prompts"></a>
 
@@ -9018,7 +9018,7 @@ Nobody drew this cabin. GPT Image 2.5 Flare on Sparkian:
 
 <a id="category-4"></a>
 
-### Layout & Typography (70)
+### Layout & Typography (71)
 
 ### No. 1: Retro Minimalist Motivational Poster Grid
 
@@ -10659,6 +10659,44 @@ The GPT Image 2.5 prompt behind this shot:
 Bookmark it before you lose it.
 ```
 
+### No. 71: Kayıp Uçurtma Animasyon Storyboard Tasarımı
+
+- **Category:** `Layout & Typography`
+- **Source:** `x`
+- **Author:** Andy
+- **Language:** `tr`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1255_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1255_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+Token360 · GPT Image 2.5 Flare kullanılarak
+
+İpucu 👇
+
+Orijinal kısa film 'Kayıp Uçurtma' için tasarlanmış, tek kare dikey animasyon ön prodüksiyon storyboard'u.
+
+#### Prompt
+
+```text
+用 Token360 · GPT Image 2.5 Flare
+
+提示词 👇
+
+一张单画幅竖版动画前期制作分镜板，为原创短片《遗失的风筝》设计。
+
+画面须为一张合成图片，包含两个部分：
+1. 角色设计稿
+2. 电影分镜故事板页
+
+重要：
+必须创作完全原创的动画角色。
+不得模仿任何已有版权的动画角色或具体影片。
+```
+
 <a id="featured-prompts"></a>
 
 ## 🔥 Featured Prompts
@@ -10873,4 +10911,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-12-12.
+> This README is auto-generated. 2026-12-13.
