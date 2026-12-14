@@ -105,7 +105,7 @@ Every record keeps its category, source, author, source link, input references a
 | Total Prompts | **444** |
 | Categories | **4** |
 | Preview Images | **444** |
-| Last Updated | **2026-12-13** |
+| Last Updated | **2026-12-14** |
 
 <a id="browse-by-category"></a>
 
@@ -10911,4 +10911,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-12-13.
+> This README is auto-generated. 2026-12-14.
