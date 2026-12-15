@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-gpt-image-2.5-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-444%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-445%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 
 | [Browse prompts](https://www.atlascloud.ai/prompts-hub/gpt-image-2-5-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ Every record keeps its category, source, author, source link, input references a
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **444** |
+| Total Prompts | **445** |
 | Categories | **4** |
-| Preview Images | **444** |
-| Last Updated | **2026-12-14** |
+| Preview Images | **445** |
+| Last Updated | **2026-12-15** |
 
 <a id="browse-by-category"></a>
 
@@ -114,7 +114,7 @@ Every record keeps its category, source, author, source link, input references a
 
 - [`Reference Fidelity`](#category-1): **78**
 - [`Precision Editing`](#category-2): **17**
-- [`Style & Intelligence`](#category-3): **278**
+- [`Style & Intelligence`](#category-3): **279**
 - [`Layout & Typography`](#category-4): **71**
 
 <a id="all-prompts"></a>
@@ -2363,7 +2363,7 @@ Photorealistic contact shadows and fabric texture.
 
 <a id="category-3"></a>
 
-### Style & Intelligence (278)
+### Style & Intelligence (279)
 
 ### No. 1: Cyberpunk Metropolis At Night
 
@@ -9016,6 +9016,36 @@ Nobody drew this cabin. GPT Image 2.5 Flare on Sparkian:
 "A clean cutaway illustration of a two-story timber cabin showing the kitchen, the loft and a wood stove. Isometric view, soft shadows, white background, no text."
 ```
 
+### No. 279: Chiếc Thuyền Chèo Đơn Độc Trên Bãi Triều Lúc Bình Minh
+
+- **Category:** `Style & Intelligence`
+- **Source:** `x`
+- **Author:** Alyssa
+- **Language:** `vi`
+- **Result:** [View](https://static.atlascloud.ai/prompt/gpt-image-2-5/1257_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1257_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### Description
+
+Được tạo bằng Token360 · GPT Image 2.5 Flare
+
+Gợi ý 👇
+
+Một cảnh quay điện ảnh của một chiếc thuyền chèo bằng gỗ đơn độc mắc cạn trên một bãi triều rộng lớn, được chiếu sáng bởi ánh sáng xanh lạnh lẽo trước bình minh xuyên qua lớp sương mù, d
+
+#### Prompt
+
+```text
+Made with Token360 · GPT Image 2.5 Flare
+
+Prompt 👇
+
+A cinematic rendering of a solitary wooden rowboat beached on a wide tidal flat, illuminated by cool pre-dawn blue light breaking through the fog, dense volumetric fog creating atmospheric layers, warm backlighting along the
+```
+
 <a id="category-4"></a>
 
 ### Layout & Typography (71)
@@ -10911,4 +10941,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-12-14.
+> This README is auto-generated. 2026-12-15.

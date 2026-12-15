@@ -15898,5 +15898,41 @@
       ],
       "video": ""
     }
+  },
+  {
+    "id": 1257,
+    "title": "Solitary Rowboat On Tidal Flat At Dawn",
+    "description": "Made with Token360 · GPT Image 2.5 Flare\n\nPrompt 👇\n\nA cinematic rendering of a solitary wooden rowboat beached on a wide tidal flat, illuminated by cool pre-dawn blue light breaking through the fog, d",
+    "prompt": "Made with Token360 · GPT Image 2.5 Flare\n\nPrompt 👇\n\nA cinematic rendering of a solitary wooden rowboat beached on a wide tidal flat, illuminated by cool pre-dawn blue light breaking through the fog, dense volumetric fog creating atmospheric layers, warm backlighting along the",
+    "original_prompt": "Made with Token360 · GPT Image 2.5 Flare\n\nPrompt 👇\n\nA cinematic rendering of a solitary wooden rowboat beached on a wide tidal flat, illuminated by cool pre-dawn blue light breaking through the fog, dense volumetric fog creating atmospheric layers, warm backlighting along the",
+    "translated_prompt": "",
+    "source_link": "https://x.com/Alyssa4aicreate/status/2132631693316288689",
+    "source_published_at": "2026-12-15T00:19:52.000Z",
+    "source_platform": "x",
+    "author_name": "Alyssa",
+    "author_link": "https://x.com/Alyssa4aicreate",
+    "language": "en",
+    "likes": 0,
+    "results_count": 0,
+    "need_reference_images": false,
+    "prompt_categories": [
+      "Style & Intelligence"
+    ],
+    "remote_images": [
+      "https://static.atlascloud.ai/prompt/gpt-image-2-5/1257_0.jpg"
+    ],
+    "x_meta": {
+      "tweet_id": "2132631693316288689",
+      "confidence": "low",
+      "prompt_kind": "raw"
+    },
+    "category": "Style & Intelligence",
+    "sort_order": 531,
+    "local_media": {
+      "images": [
+        "media/gpt-image-2-5/1257_0.jpg"
+      ],
+      "video": ""
+    }
   }
 ]

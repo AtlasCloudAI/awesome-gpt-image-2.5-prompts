@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-gpt-image-2.5-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-444%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-445%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)
 
 | [浏览提示词](https://www.atlascloud.ai/prompts-hub/gpt-image-2-5-prompt?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts&locale=zh-CN) | [提交提示词](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) | [获取 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-gpt-image-2.5-prompts) |
 |---|---|---|---|
@@ -102,10 +102,10 @@ GPT Image 2.5(官方名 ChatGPT Images 2.5,2026-09-08 发布)是 OpenAI 的图�
 
 | 指标 | 数量 |
 |--------|-------|
-| 提示词总数 | **444** |
+| 提示词总数 | **445** |
 | 分类数 | **4** |
-| 预览图数 | **444** |
-| 最后更新 | **2026-12-14** |
+| 预览图数 | **445** |
+| 最后更新 | **2026-12-15** |
 
 <a id="browse-by-category"></a>
 
@@ -114,7 +114,7 @@ GPT Image 2.5(官方名 ChatGPT Images 2.5,2026-09-08 发布)是 OpenAI 的图�
 
 - [`参考图保真`](#category-1): **78**
 - [`精准编辑`](#category-2): **17**
-- [`风格与理解力`](#category-3): **278**
+- [`风格与理解力`](#category-3): **279**
 - [`复杂版式与文字`](#category-4): **71**
 
 <a id="all-prompts"></a>
@@ -2363,7 +2363,7 @@ Photorealistic contact shadows and fabric texture.
 
 <a id="category-3"></a>
 
-### 风格与理解力 (278)
+### 风格与理解力 (279)
 
 ### No. 1: 赛博朋克夜都市
 
@@ -9016,6 +9016,36 @@ Nobody drew this cabin. GPT Image 2.5 Flare on Sparkian:
 "A clean cutaway illustration of a two-story timber cabin showing the kitchen, the loft and a wood stove. Isometric view, soft shadows, white background, no text."
 ```
 
+### No. 279: 黎明潮滩上的孤舟
+
+- **分类:** `风格与理解力`
+- **来源:** `x`
+- **作者:** Alyssa
+- **语言:** `zh`
+- **成品图:** [查看](https://static.atlascloud.ai/prompt/gpt-image-2-5/1257_0.jpg)
+
+<p>
+  <img src="https://static.atlascloud.ai/prompt/gpt-image-2-5/1257_0.jpg" width="480" referrerpolicy="no-referrer">
+</p>
+
+#### 描述
+
+使用Token360和GPT Image 2.5 Flare制作
+
+提示👇
+
+电影级渲染：一艘孤寂的木制划艇搁浅在广阔的潮滩上，被穿透雾气的凉爽黎明前蓝光照亮。
+
+#### 提示词
+
+```text
+Made with Token360 · GPT Image 2.5 Flare
+
+Prompt 👇
+
+A cinematic rendering of a solitary wooden rowboat beached on a wide tidal flat, illuminated by cool pre-dawn blue light breaking through the fog, dense volumetric fog creating atmospheric layers, warm backlighting along the
+```
+
 <a id="category-4"></a>
 
 ### 复杂版式与文字 (71)
@@ -10911,4 +10941,4 @@ npx tsc --noEmit
 
 > 所有提示词仅用于学习、整理和检索。如有内容需要移除，请提交 issue。
 
-> 此 README 为自动生成。 2026-12-14.
+> 此 README 为自动生成。 2026-12-15.
